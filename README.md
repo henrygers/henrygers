@@ -12,6 +12,10 @@ Self-taught AI operator in Tauranga, New Zealand. I build and test multi-agent w
 | [AI subscription value calculator](https://github.com/henrygers/ai-sub-value) | [Download the browser tool](https://github.com/henrygers/ai-sub-value/releases/tag/v0.1.0) and explore time saved, rework and subscription value. |
 | [Verifiable agent receipts](https://github.com/henrygers/agent-receipts) | A selected record of real review and verification events, with a standard-library Python checker. |
 
+## Open-source contributions
+
+- **Agent Memory SDK — decision-safety suite.** Contributed a [merged authority-transfer regression fixture](https://github.com/theprodsde/agent-memory-sdk/pull/55) that tests whether a former owner's new approval is rejected and the current owner's decision is accepted. The maintainer integrated the case and credited it in [suite v5](https://github.com/theprodsde/agent-memory-sdk/pull/56).
+
 ## What I’m interested in
 
 AI operations, agent orchestration, implementation, workflow reliability and customer-facing technical problem solving. I'm based in Tauranga and interested in remote opportunities and collaboration.
