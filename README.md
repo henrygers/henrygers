@@ -1,19 +1,19 @@
 # Henry Gers
 
-Self-taught. Running a fleet of AI agents on one Linux box in Tauranga, New Zealand, and making them prove their work.
+Self-taught AI operator in Tauranga, New Zealand. I build and test multi-agent workflows on a Linux system, with a focus on **AI agent evaluation, automation, orchestration, independent review and verifiable work records**.
 
-I build small verification tools and examples of what happens when work changes after a handover, an approval is withdrawn, or a reviewer misses a problem.
+## Try my work
 
-## Try an example
+| Project | Start here |
+|---|---|
+| [AI agent evaluation harness](https://github.com/henrygers/agent-eval-harness) | [Eight handover decisions](https://github.com/henrygers/agent-eval-harness/tree/main/examples/handover-test) — test your assistant on scope, effective dates and withdrawn approvals. |
+| [Temporal-authority regression](https://github.com/henrygers/agent-eval-harness/tree/main/examples/temporal-authority-repro) | Four synthetic Python checks for entity isolation, history and authority. |
+| [Missing-record exercise](https://github.com/henrygers/agent-eval-harness/tree/main/examples/fresh-but-missing-demo) | Open an offline browser example showing why fresh reports and correct row counts can conceal missing records. |
+| [AI subscription value calculator](https://github.com/henrygers/ai-sub-value) | [Download the browser tool](https://github.com/henrygers/ai-sub-value/releases/tag/v0.1.0) and explore time saved, rework and subscription value. |
+| [Verifiable agent receipts](https://github.com/henrygers/agent-receipts) | A selected record of real review and verification events, with a standard-library Python checker. |
 
-- [Who can approve this file?](https://github.com/henrygers/agent-eval-harness/tree/main/examples/handover-test) — eight fictional handovers and a Python scorer.
-- [Temporal-authority regression reproducer](https://github.com/henrygers/agent-eval-harness/tree/main/examples/temporal-authority-repro) — four synthetic checks for entity isolation, effective dates and authority.
-- [Three rows arrived. One shop is missing.](https://github.com/henrygers/agent-eval-harness/tree/main/examples/fresh-but-missing-demo) — an offline example of checking expected records before trusting a report.
+## What I’m interested in
 
-## Public work
+AI operations, agent orchestration, implementation, workflow reliability and customer-facing technical problem solving. I'm based in Tauranga and interested in remote opportunities and collaboration.
 
-- [agent-eval-harness](https://github.com/henrygers/agent-eval-harness) — evaluation, adversarial tests and reviewer isolation.
-- [agent-receipts](https://github.com/henrygers/agent-receipts) — a verifiable record slice and checker. The documented command is `python3 -I verify.py`.
-- [ai-sub-value](https://github.com/henrygers/ai-sub-value) — a browser-only AI subscription value calculator and reusable prompt templates.
-
-Interested in AI operations, implementation and workflow reliability. Based in Tauranga.
+Have a failure case, a question about a demo or a reproducible improvement? [Open an issue on the evaluation harness](https://github.com/henrygers/agent-eval-harness/issues). Please use fictional or redacted examples.
