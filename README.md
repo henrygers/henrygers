@@ -4,6 +4,8 @@ Self-taught AI operator in Tauranga, New Zealand. I build and test multi-agent w
 
 ## Try my work
 
+**[Download the three offline evaluation exercises (ZIP)](https://github.com/henrygers/agent-eval-harness/releases/download/examples-v0.1.0/agent-eval-examples-v0.1.0.zip)** and try them locally.
+
 | Project | Start here |
 |---|---|
 | [AI agent evaluation harness](https://github.com/henrygers/agent-eval-harness) | [Eight handover decisions](https://github.com/henrygers/agent-eval-harness/tree/main/examples/handover-test) — test your assistant on scope, effective dates and withdrawn approvals. |
@@ -15,6 +17,11 @@ Self-taught AI operator in Tauranga, New Zealand. I build and test multi-agent w
 ## Open-source contributions
 
 - **Agent Memory SDK — decision-safety suite.** Contributed a [merged authority-transfer regression fixture](https://github.com/theprodsde/agent-memory-sdk/pull/55) that tests whether a former owner's new approval is rejected and the current owner's decision is accepted. The maintainer integrated the case and credited it in [suite v5](https://github.com/theprodsde/agent-memory-sdk/pull/56).
+
+- **Agent Memory SDK — schema validation.** Reported a [maintainer-confirmed schema defect](https://github.com/theprodsde/agent-memory-sdk/issues/58) and submitted the assigned [repair and schema-wide regression](https://github.com/theprodsde/agent-memory-sdk/pull/61). All 12 upstream CI jobs passed; maintainer review is pending.
+- **Graphiti — entity-scope regression.** Proposed two shared-provider invalidation controls that the [PR contributor implemented](https://github.com/getzep/graphiti/pull/2320#issuecomment-7944132187) in the open pull request.
+
+I use AI-assisted development and review, with reproducible checks and public source evidence.
 
 ## What I’m interested in
 
