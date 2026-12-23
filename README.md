@@ -18,7 +18,7 @@ Self-taught AI operator in Tauranga, New Zealand. I build and test multi-agent w
 
 - **Agent Memory SDK — decision-safety suite.** Contributed a [merged authority-transfer regression fixture](https://github.com/theprodsde/agent-memory-sdk/pull/55) that tests whether a former owner's new approval is rejected and the current owner's decision is accepted. The maintainer integrated the case and credited it in [suite v5](https://github.com/theprodsde/agent-memory-sdk/pull/56).
 
-- **Agent Memory SDK — schema validation.** Reported a [maintainer-confirmed schema defect](https://github.com/theprodsde/agent-memory-sdk/issues/58) and submitted the assigned [repair and schema-wide regression](https://github.com/theprodsde/agent-memory-sdk/pull/61). All 12 upstream CI jobs passed; maintainer review is pending.
+- **Agent Memory SDK — schema validation.** Reported a [maintainer-confirmed schema defect](https://github.com/theprodsde/agent-memory-sdk/issues/58), then contributed the assigned [merged repair and schema-wide regression](https://github.com/theprodsde/agent-memory-sdk/pull/61). All 12 upstream CI jobs passed and the maintainer [credited the contribution](https://github.com/theprodsde/agent-memory-sdk/pull/61#issuecomment-7979657947).
 - **Graphiti — entity-scope regression.** Proposed two shared-provider invalidation controls that the [PR contributor implemented](https://github.com/getzep/graphiti/pull/2320#issuecomment-7944132187) in the open pull request.
 
 I use AI-assisted development and review, with reproducible checks and public source evidence.
