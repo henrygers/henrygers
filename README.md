@@ -22,6 +22,8 @@ Both runs score **1 out of 2**. Both grades flip. Before replacing saved grades,
 
 [My AI-assisted test for Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6877#issuecomment-8124424741) used isolated solver and scorer functions. [Another contributor tested saved logs](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6877#issuecomment-8148730819) and reported **4 of 8 individual grades changed** while accuracy stayed at 50%.
 
+[Try the grade comparison](https://github.com/henrygers/agent-eval-harness/tree/main/examples/same-score) with fictional data and standard-library Python.
+
 ## Open-source contributions
 
 - **Agent Memory SDK.** I contributed a [test for a change of owner](https://github.com/theprodsde/agent-memory-sdk/pull/55) that the maintainer [integrated into the benchmark](https://github.com/theprodsde/agent-memory-sdk/pull/56). Then I showed how [staying silent could earn the same two rates as remembering correctly](https://github.com/theprodsde/agent-memory-sdk/pull/56#issuecomment-7948455065). The maintainer [added a check for what the agent remembered](https://github.com/theprodsde/agent-memory-sdk/pull/74) and [clarified which answers count](https://github.com/theprodsde/agent-memory-sdk/pull/76).
